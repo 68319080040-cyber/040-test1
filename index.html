@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="shortcut icon" href="image/logotatc.gif" type="image/x-icon">
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <style>
+        .custom-carousel {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .h5 {
+            font-family: 'Prompt', sans-serif;
+            font-weight: 700;
+            /* ตัวหนา */
+            color: #3399ff;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+        }
+
+        .p {
+            font-family: 'Prompt', sans-serif;
+            font-weight: 600;
+            /* หนากว่าปกติเล็กน้อย */
+            color: #dcdcdc;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .custom-blue {
+            background-color: #1e3a8a;
+            /* สีกรมท่า */
+        }
+
+        .container {
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+        }
+
+        .contact-section {
+            background: linear-gradient(to right, #0f172a, #1e3a8a);
+            min-height: 100vh;
+        }
+
+        .form-control {
+            background-color: #334155;
+            color: #fff;
+            border: 1px solid #3b82f6;
+        }
+
+        .form-control::placeholder {
+            color: #cbd5e1;
+        }
+
+        .form-control:focus {
+            background-color: #1e293b;
+            color: #fff;
+            box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.25);
+            border-color: #3b82f6;
+        }
+
+        .btn-outline-light:hover {
+            background-color: #3b82f6;
+            color: #fff;
+            border-color: #3b82f6;
+        }
+    </style>
+    <header>
+        <nav class="navbar navbar-expand-lg custom-blue navbar-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="#">Siwat Kaewmee</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"
+                    aria-label="Slide 5"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5"
+                    aria-label="Slide 6"></button>
+            </div>
+            <div class="container my-4">
+                <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="/image/สายวิชา ศิลปะ และ ภาษาต่างประเทศ 1.jpg" class="d-block w-100 rounded"
+                                alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="h5">First slide label</h5>
+                                <p class="p">เเฟ้มสะสมผลงาน</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/image/2.jpg" class="d-block w-100" alt="2000">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="h5">Second slide label</h5>
+                                <p class="p">ประวัติส่วนตัว</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/image/3.jpg" class="d-block w-100" alt="2000">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="h5">Third slide label</h5>
+                                <p class="p">คำนำ</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/image/4.jpg" class="d-block w-100" alt="2000">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="h5">Fourth slide label</h5>
+                                <p class="p">ประวัติการศึกาา</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/image/5.jpg" class="d-block w-100" alt="2000">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="h5">Fifth slide label</h5>
+                                <p class="p">ผลการเรียน</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="/image/6.jpg" class="d-block w-100" alt="2000">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="h5">Sixth slide label</h5>
+                                <p class="p">ขอบคุณครับ</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+    </header>
+    <main>
+        <div class="container">
+            <section id="projects" class="my-5">
+                <h2 class="h5">My Projects</h2>
+                <p class="p">Here are some of the projects I have worked on.</p>
+                <div class="tab-content" id="myTabContent">
+                    <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab"
+                        tabindex="0">
+                        <div class="container mt-5" style="font-family: 'Kanit', sans-serif;">
+                            <div class="row row-cols-1 row-cols-md-3 g-3">
+
+                                <!-- การ์ดโปรเจค 1 -->
+                                <div class="col">
+                                    <div class="card h-100 d-flex flex-column">
+                                        <img src="/image/p2.jfif" class="card-img-top" alt="">
+                                        <div class="card-body d-flex flex-column">
+                                            <small class="text-muted">10/08/2025</small>
+                                            <h6 class="card-title mt-2 fw-bold">ตู้ล็อคเกอร์คีย์การ์ด</h6>
+                                            <p class="card-text flex-grow-1">
+                                                ระบบตู้ล็อกเกอร์ที่ใช้คีย์การ์ดควบคุม
+                                                เพิ่มความปลอดภัยและบันทึกข้อมูลผู้ใช้งาน...
+                                            </p>
+                                            <button type="button" class="btn btn-primary btn-sm mt-auto"
+                                                data-bs-toggle="modal" data-bs-target="#lockerModal1">
+                                                ดูรายละเอียด
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Modal 1 -->
+                                <div class="modal fade" id="lockerModal1" tabindex="-1"
+                                    aria-labelledby="lockerModalLabel1" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title fw-bold" id="lockerModalLabel1">
+                                                    ตู้ล็อคเกอร์คีย์การ์ด</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                    aria-label="ปิด"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    โปรเจคนี้เป็นระบบตู้ล็อคเกอร์ที่ควบคุมด้วยคีย์การ์ด (RFID)
+                                                    เพื่อเพิ่มความปลอดภัยในการจัดเก็บสิ่งของ
+                                                    ใช้งานร่วมกับไมโครคอนโทรลเลอร์ Arduino หรือ ESP32
+                                                </p>
+                                                <ul>
+                                                    <li>รองรับการอ่านคีย์การ์ด RFID</li>
+                                                    <li>ควบคุมการเปิด-ปิดด้วยระบบไฟฟ้า</li>
+                                                    <li>บันทึกเวลาและผู้ใช้งานแต่ละราย</li>
+                                                    <li>แสดงสถานะผ่านจอแสดงผล</li>
+                                                </ul>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="button" class="btn btn-secondary"
+                                                    data-bs-dismiss="modal">ปิด</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- การ์ดโปรเจค 2 -->
+                                <div class="col">
+                                    <div class="card h-100 d-flex flex-column">
+                                        <img src="/image/p3.jfif" class="card-img-top" alt="">
+                                        <div class="card-body d-flex flex-column">
+                                            <small class="text-muted">10/08/2025</small>
+                                            <h6 class="card-title mt-2 fw-bold">ตู้ล็อคเกอร์คีย์การ์ด</h6>
+                                            <p class="card-text flex-grow-1">
+                                                ระบบตู้ล็อกเกอร์ที่ใช้คีย์การ์ดควบคุม
+                                                เพิ่มความปลอดภัยและบันทึกข้อมูลผู้ใช้งาน...
+                                            </p>
+                                            <button type="button" class="btn btn-primary btn-sm mt-auto"
+                                                data-bs-toggle="modal" data-bs-target="#lockerModal1">
+                                                ดูรายละเอียด
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Modal 1 -->
+                                <div class="modal fade" id="lockerModal1" tabindex="-1"
+                                    aria-labelledby="lockerModalLabel1" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title fw-bold" id="lockerModalLabel1">
+                                                    ตู้ล็อคเกอร์คีย์การ์ด</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                    aria-label="ปิด"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    โปรเจคนี้เป็นระบบตู้ล็อคเกอร์ที่ควบคุมด้วยคีย์การ์ด (RFID)
+                                                    เพื่อเพิ่มความปลอดภัยในการจัดเก็บสิ่งของ
+                                                    ใช้งานร่วมกับไมโครคอนโทรลเลอร์ Arduino หรือ ESP32
+                                                </p>
+                                                <ul>
+                                                    <li>รองรับการอ่านคีย์การ์ด RFID</li>
+                                                    <li>ควบคุมการเปิด-ปิดด้วยระบบไฟฟ้า</li>
+                                                    <li>บันทึกเวลาและผู้ใช้งานแต่ละราย</li>
+                                                    <li>แสดงสถานะผ่านจอแสดงผล</li>
+                                                </ul>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="button" class="btn btn-secondary"
+                                                    data-bs-dismiss="modal">ปิด</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="card h-100 d-flex flex-column">
+                                        <img src="/image/p1.jfif" class="card-img-top" alt="">
+                                        <div class="card-body d-flex flex-column">
+                                            <small class="text-muted">10/08/2025</small>
+                                            <h6 class="card-title mt-2 fw-bold">ตู้ล็อคเกอร์คีย์การ์ด</h6>
+                                            <p class="card-text flex-grow-1">
+                                                ระบบตู้ล็อกเกอร์ที่ใช้คีย์การ์ดควบคุม
+                                                เพิ่มความปลอดภัยและบันทึกข้อมูลผู้ใช้งาน...
+                                            </p>
+                                            <button type="button" class="btn btn-primary btn-sm mt-auto"
+                                                data-bs-toggle="modal" data-bs-target="#lockerModal1">
+                                                ดูรายละเอียด
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Modal 1 -->
+                                <div class="modal fade" id="lockerModal1" tabindex="-1"
+                                    aria-labelledby="lockerModalLabel1" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title fw-bold" id="lockerModalLabel1">
+                                                    ตู้ล็อคเกอร์คีย์การ์ด</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                    aria-label="ปิด"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    โปรเจคนี้เป็นระบบตู้ล็อคเกอร์ที่ควบคุมด้วยคีย์การ์ด (RFID)
+                                                    เพื่อเพิ่มความปลอดภัยในการจัดเก็บสิ่งของ
+                                                    ใช้งานร่วมกับไมโครคอนโทรลเลอร์ Arduino หรือ ESP32
+                                                </p>
+                                                <ul>
+                                                    <li>รองรับการอ่านคีย์การ์ด RFID</li>
+                                                    <li>ควบคุมการเปิด-ปิดด้วยระบบไฟฟ้า</li>
+                                                    <li>บันทึกเวลาและผู้ใช้งานแต่ละราย</li>
+                                                    <li>แสดงสถานะผ่านจอแสดงผล</li>
+                                                </ul>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="button" class="btn btn-secondary"
+                                                    data-bs-dismiss="modal">ปิด</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+                <footer>
+                    <section id="contact" class="py-5 contact-section">
+                        <div class="container">
+                            <div class="bg-dark text-light p-5 rounded-4 shadow-lg border border-primary">
+                                <h2 class="text-center fw-bold mb-4">
+                                    <i class="bi bi-envelope-fill me-2"></i> ติดต่อเรา <span
+                                        class="text-primary">(Contact Me)</span>
+                                </h2>
+                                <form>
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="firstName" class="form-label text-primary">ชื่อ
+                                                (First Name)</label>
+                                            <input type="text" class="form-control" id="firstName"
+                                                placeholder="กรอกชื่อของคุณ">
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="lastName" class="form-label text-primary">นามสกุล (Last
+                                                Name)</label>
+                                            <input type="text" class="form-control" id="lastName"
+                                                placeholder="กรอกนามสกุลของคุณ">
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label text-primary">อีเมล (Email
+                                            Address)</label>
+                                        <input type="email" class="form-control" id="email"
+                                            placeholder="your@email.com">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="message" class="form-label text-primary">ข้อความ
+                                            (Message)</label>
+                                        <textarea class="form-control" id="message" rows="5"
+                                            placeholder="เขียนข้อความของคุณที่นี่..."></textarea>
+                                    </div>
+                                    <div class="text-center">
+                                        <button type="submit"
+                                            class="btn btn-outline-light px-4 py-2">ส่งข้อความ</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </section>
+
+                    </form>
+        </div>
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
